@@ -49,3 +49,8 @@ We can also add an `else` clause to an `if` statement to provide code that will 
 
 - If _condition_ is `true`, _statement1_ is executed. Then the program _skips_ _statement2_ and executes any code statements following the `if`/`else` clause.
 - If _condition_ is `false`, _statement1_ is _skipped_ and _statement2_ is executed. After _statement2_ completes, the program executes any code statements following the `if`/`else` clause.
+
+![](https://github.com/devcre/Cplusplus/blob/master/Day03/Images/if_statement_example_withElse.png)
+
+So in the code above, if `coin` is equal to 1, the program outputs "Heads"; if it does not, then it outputs "Tails".
+**Note**: It's either or -- only one of them will execute!
