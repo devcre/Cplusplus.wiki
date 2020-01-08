@@ -64,7 +64,33 @@ This where `else if` comes in
 
 The `else if` statement always comes after the `if` statement and before the `else` statement. The `else if` statement also takes a condition.
 
-And you con have more than one of them~ Here's an example with three of them:
+And you con have more than one of them. Here's an example with three of them:
 
 ![](https://github.com/devcre/Cplusplus/blob/master/Day03/Images/if_statement_example_withelseIf.png)
 
+## 6. Switch Statement
+Now that we know how `if`, `else if`, `else`, work, we can write programs that have multiple outcomes. Programs with multiple outcomes are so common that C++ provides a special statement for it... the `switch` statement.
+
+A `switch` statement provides an alternative syntax that is easier to read and write. However, you are going to find these less frequently than `if`, `else if`, `else` in the wild.
+
+A `switch` statement looks like this:
+
+![](https://github.com/devcre/Cplusplus/blob/master/Day03/Images/switch_example.png)
+
+- The `switch` keyword initiates the statement and is followed by `()`, which contains the value that each case will compare. In the example, the value or expression of the switch statement is `grade`. One restriction on this expression is that it must evaluate to an integral type(`int`, `char`, `short`, `long`, `long long`, or `enum`).
+- Inside the block, `{}`, there are multiple cases.
+- The `case` keyword checks if the expression matches the specified value that comes after it. The value that comes following the first case is `9`. If the value of `grade` is equal to `9`, then the code that follows the `:` would run.
+- The `break` keyword tells the computer to exit the block and not execute any more code or check any other cases inside the code block.
+- At the end of each switch statement, there is a `default` statement. If none of the cases are `true`, then the code in the `default` statement will run. It's essentially the `else` part.
+
+In the code above, suppose `grade` is equal to `10`, then the output would be "Sophomore".
+
+**Note**: Without the `break` keyword at the end of each case, the program would execute the code for the first matching case and _all_ subsequent cases, including the `default` code. This behavior is different from `if` / `else` conditional statements which execute only one block of code.
+
+## 7. Review
+Here are some of the major concepts:
+- An `if` statement checks a condition and will execute a task if that condition evaluates to true.
+- `if` / `else` statements make binary decisions and execute different code blocks based on a provided condition.
+- We can add more conditions using `else if` statements.
+- Relational operators, including `<`, `>`, `<=`, `>=`, `==`, and `!=` can compare two values.
+- A `switch` statement can be used to simplify the process of writing multiple `else if` statements The `break` keyword stops the remaining cases from being checked and executed in a switch statement.
