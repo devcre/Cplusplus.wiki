@@ -41,3 +41,11 @@ To have a condition, we need relational operators:
 - `<=` less than or equal to
 
 Relational operators compare the value on the left with the value on the right.
+
+## 4. Else Clause
+We can also add an `else` clause to an `if` statement to provide code that will only be executed if the condition is `false`. Here's a form of an `if` statement that includes an `else` clause:
+
+![](https://github.com/devcre/Cplusplus/blob/master/Day03/Images/if_statement_elseClause.png)
+
+- If _condition_ is `true`, _statement1_ is executed. Then the program _skips_ _statement2_ and executes any code statements following the `if`/`else` clause.
+- If _condition_ is `false`, _statement1_ is _skipped_ and _statement2_ is executed. After _statement2_ completes, the program executes any code statements following the `if`/`else` clause.
