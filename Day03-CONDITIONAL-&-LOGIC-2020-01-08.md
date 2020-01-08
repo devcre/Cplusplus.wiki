@@ -54,3 +54,17 @@ We can also add an `else` clause to an `if` statement to provide code that will 
 
 So in the code above, if `coin` is equal to 1, the program outputs "Heads"; if it does not, then it outputs "Tails".
 **Note**: It's either or -- only one of them will execute!
+
+## 5. Else If
+So what happens if you want more than two possible outcomes?
+
+This where `else if` comes in
+
+![](https://github.com/devcre/Cplusplus/blob/master/Day03/Images/if_statement_elseIf.png)
+
+The `else if` statement always comes after the `if` statement and before the `else` statement. The `else if` statement also takes a condition.
+
+And you con have more than one of them~ Here's an example with three of them:
+
+![](https://github.com/devcre/Cplusplus/blob/master/Day03/Images/if_statement_example_withelseIf.png)
+
