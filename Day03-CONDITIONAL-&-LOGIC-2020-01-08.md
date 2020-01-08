@@ -23,3 +23,21 @@ If the _condition_ is `true`, then the _statements_ within are executed. Otherwi
 ![](https://github.com/devcre/Cplusplus/blob/master/Day03/Images/if_statement_example.png)
 
 - The `if` keyword is followed by a set of parentheses `()`.
+- Inside the parentheses `()`, a condition is provided that evaluates to `true` or `false`.
+- If the condition evaluates to `true`, the code inside the curly braces `{}` runs, or executes.
+- If the condition evaluates to `false`, the block won't execute.
+
+So in the code above, if `flip` is equal to `, the program outputs "Heads"; if it does not, then nothing happens and the program continues.
+
+## 3. Relational Operators
+When writing conditional statements, sometimes we need to use different types of operators to compare values. These operators are called _relational operators_.
+
+To have a condition, we need relational operators:
+- `==` equal to
+- `!=` not equal to
+- `>` greater than
+- `<` less than
+- `>=` grater than or equal to
+- `<=` less than or equal to
+
+Relational operators compare the value on the left with the value on the right.
