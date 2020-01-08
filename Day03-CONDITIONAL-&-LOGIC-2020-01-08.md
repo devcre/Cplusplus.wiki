@@ -94,3 +94,5 @@ Here are some of the major concepts:
 - We can add more conditions using `else if` statements.
 - Relational operators, including `<`, `>`, `<=`, `>=`, `==`, and `!=` can compare two values.
 - A `switch` statement can be used to simplify the process of writing multiple `else if` statements The `break` keyword stops the remaining cases from being checked and executed in a switch statement.
+
+[Conditionals & Logic: Cheat Sheet](https://github.com/devcre/Cplusplus/blob/master/Day03/learn-cpp-conditionals-and-logic.pdf)
