@@ -12,3 +12,16 @@ We will also discuss the order of operations.
 
 ![](https://github.com/devcre/Cplusplus/blob/master/Day04/Images/logical%20operators.png)
 
+## 2. Logical Oerator: &&
+The `and` logical operator is denoted by `&&`.
+
+It returns `true` if the condition on the left _and_ the condition on the right are both `true`. Otherwise, it returns `false`.
+
+Here's the truth table:
+
+![](https://github.com/devcre/Cplusplus/blob/master/Day04/Images/truth%20table%20AND.png)
+
+For instance:
+- `( 1 < 2 && 2 < 3 )` returns `true`
+- `( 1 < 2 && 2 > 3 )` returns `false`
+**Note**: The keyword `and` can also be used in the place of `&&`.
