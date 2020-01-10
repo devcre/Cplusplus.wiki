@@ -57,3 +57,9 @@ For instance:
 - ( !(10 < 11) )` returns `false`
 
 **Note**: The keyword `not` can be used in the place of `!`.
+
+## 5. Review
+In this chapter we've added more operators to our toolbox:
+- `&&`: the `and` logical operator
+- `||`: the `or` logical operator
+- `!`: the `not` logical operator
