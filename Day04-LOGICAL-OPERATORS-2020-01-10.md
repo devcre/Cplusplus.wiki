@@ -24,4 +24,36 @@ Here's the truth table:
 For instance:
 - `( 1 < 2 && 2 < 3 )` returns `true`
 - `( 1 < 2 && 2 > 3 )` returns `false`
+
 **Note**: The keyword `and` can also be used in the place of `&&`.
+
+## 3. Logical Operator: ||
+The `or` logical operator is denoted by `||`.
+
+It returns `true` when the condition on the left is `true` _or_ the condition on the right is `true`. Only one of them needs to be `true`.
+
+Here's the truth table:
+
+![](https://github.com/devcre/Cplusplus/blob/master/Day04/Images/truth%20table%20OR.png)
+
+For instance:
+- `( 1 < 2 || 2 > 3 )` returns `true`
+- `( 1 > 2 || 2 > 3 )` returns `false`
+
+**Note**: The keyword `or` can be used in the place of `||`.
+
+## 4. Logical Operator: !
+The `not` logical operator is denoted by `!`.
+
+It reverses the `bool` outcome of the expression that immediately follows.
+
+Here's the truth table:
+
+![](https://github.com/devcre/Cplusplus/blob/master/Day04/Images/truth%20table%20NOT.png)
+
+For instance:
+- `( !true )` returns `false`
+- `( !false )` returns `true`
+- ( !(10 < 11) )` returns `false`
+
+**Note**: The keyword `not` can be used in the place of `!`.
